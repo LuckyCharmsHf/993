@@ -1,0 +1,8 @@
+
+export default function App(){
+return <div className="site">
+<header><h1>Lucky Charms</h1><p>Wissen ist wie der Kosmos</p></header>
+<section><h2>Sprachinstitut</h2><p>Deutsch · Englisch · Spanisch · Japanisch · Russisch · Koreanisch · Chinesisch</p></section>
+<section><h2>Kontakt</h2><p>Henfortstr. 93 · 15111219064 · luckycharmshf@gmail.com</p></section>
+</div>
+}
